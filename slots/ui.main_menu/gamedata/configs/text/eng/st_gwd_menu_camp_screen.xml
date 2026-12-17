@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<string_table>
+  <string id="st_gwd_menu_camp_rus"><text>RU</text></string>
+  <string id="st_gwd_menu_camp_eng"><text>EN</text></string>
+  <string id="st_gwd_menu_camp_series"><text>S T A L K E R</text></string>
+  <string id="st_gwd_menu_camp_title"><text>GLOBAL</text></string>
+  <string id="st_gwd_menu_camp_suffix"><text>WAR</text></string>
+  <string id="st_gwd_menu_camp_war"><text>NEW WAR</text></string>
+  <string id="st_gwd_menu_camp_load"><text>LOAD</text></string>
+  <string id="st_gwd_menu_camp_factions"><text>FACTION EDITOR</text></string>
+  <string id="st_gwd_menu_camp_medal"><text>ACHIEVEMENTS</text></string>
+  <string id="st_gwd_menu_camp_options"><text>OPTIONS</text></string>
+  <string id="st_gwd_menu_camp_exit"><text>EXIT</text></string>
+</string_table>
