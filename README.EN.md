@@ -1,4 +1,4 @@
-# Campfire
+# Menu — Campfire
 
 A rainy night by the fire. The menu and language switch are on a green PDA display.
 
